@@ -1,0 +1,7 @@
+# Numerical experiments and figure generation; tested with Python 3.12.10.
+numpy==2.5.5
+scipy==1.18.1
+matplotlib==3.11.2
+# PDF inspection/rendering used for deliverable verification.
+pypdf==6.21.4
+pypdfium2==5.15.2
