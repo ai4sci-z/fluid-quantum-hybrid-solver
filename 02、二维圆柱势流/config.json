@@ -1,0 +1,10 @@
+{
+  "case": "cylinder",
+  "radial_cells": 12,
+  "angular_cells": 24,
+  "radius": 1.0,
+  "outer_radius": 4.0,
+  "freestream_speed": 1.0,
+  "seed": 0,
+  "parameter_origin": "小组自定的小网格接口核验参数，非论文原算例参数"
+}
