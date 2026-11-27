@@ -1,0 +1,11 @@
+{
+  "case": "couette",
+  "interior_points": 16,
+  "height": 1.0,
+  "viscosity": 0.1,
+  "dt": 0.005,
+  "steps": 40,
+  "wall_speed": 1.0,
+  "seed": 0,
+  "parameter_origin": "小组自定的小网格接口核验参数，非论文原算例参数"
+}
